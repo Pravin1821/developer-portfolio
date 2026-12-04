@@ -2,23 +2,6 @@ import { BsGithub } from "react-icons/bs";
 import { FaExternalLinkAlt } from "react-icons/fa";
 
 function ProjectCard({ project }) {
-  const isBlank = !project?.name;
-
-  if (isBlank) {
-    return (
-      <div
-        aria-label="Upcoming project slot"
-        className="border border-dashed border-[#26304a] bg-[#131730]/60 rounded-lg flex flex-col items-center justify-center min-h-[340px] sm:min-h-[380px] p-6 text-center transition-colors hover:border-[#3c486b]"
-      >
-        <div className="w-12 h-12 rounded-full border border-[#26304a] bg-[#0d1224] flex items-center justify-center text-[#64748b] mb-3">
-          <BsGithub size={22} />
-        </div>
-        <p className="text-sm font-medium text-[#94a3b8]">Project Coming Soon</p>
-        <p className="text-xs text-[#64748b] mt-1">GitHub project slot</p>
-      </div>
-    );
-  }
-
   const coverImage = project?.cover_image || "/projects/default-project.svg";
 
   return (

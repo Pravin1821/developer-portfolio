@@ -28,7 +28,7 @@ function Projects() {
       </div>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6 lg:gap-8">
-        {projectsData.slice(0, 6).map((project, i) => (
+        {projectsData.slice(0, 3).map((project, i) => (
           <ProjectCard project={project} key={project.id ?? i} />
         ))}
       </div>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg-ey" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1224"/>
+      <stop offset="100%" stop-color="#1a173d"/>
+    </linearGradient>
+    <linearGradient id="bar-ey" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16f2b3"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-ey)"/>
+  <circle cx="640" cy="110" r="130" fill="#8b5cf6" opacity="0.14"/>
+  <circle cx="160" cy="340" r="120" fill="#16f2b3" opacity="0.1"/>
+  <text x="400" y="96" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="36" font-weight="800">EyFi Reward Ladder</text>
+  <text x="400" y="130" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="17">Tiered Progression &amp; Milestone Tracking</text>
+  <!-- Ladder tiers -->
+  <g transform="translate(170, 175)">
+    <rect x="0" y="140" width="95" height="45" rx="8" fill="#111633" stroke="#2d365c" stroke-width="2"/>
+    <text x="47" y="168" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="13">TIER 1</text>
+    <rect x="120" y="105" width="95" height="80" rx="8" fill="#111633" stroke="#8b5cf6" stroke-width="2"/>
+    <text x="167" y="150" text-anchor="middle" fill="#c4b5fd" font-family="ui-monospace, monospace" font-size="13">TIER 2</text>
+    <rect x="240" y="65" width="95" height="120" rx="8" fill="#111633" stroke="#ec4899" stroke-width="2"/>
+    <text x="287" y="130" text-anchor="middle" fill="#f9a8d4" font-family="ui-monospace, monospace" font-size="13">TIER 3</text>
+    <rect x="360" y="20" width="100" height="165" rx="8" fill="#16f2b3" fill-opacity="0.14" stroke="#16f2b3" stroke-width="2"/>
+    <text x="410" y="108" text-anchor="middle" fill="#16f2b3" font-family="ui-monospace, monospace" font-size="14" font-weight="700">REWARD</text>
+  </g>
+</svg>
