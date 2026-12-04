@@ -1,0 +1,24 @@
+services:
+  dev:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    container_name: pravin-portfolio-dev
+    volumes:
+      - .:/app
+      - /app/node_modules
+    ports:
+      - "3000:3000"
+      - "5000:5000"
+    env_file:
+      - .env
+
+  prod:
+    build:
+      context: .
+      dockerfile: Dockerfile.prod
+    container_name: pravin-portfolio-prod
+    ports:
+      - "5000:5000"
+    env_file:
+      - .env

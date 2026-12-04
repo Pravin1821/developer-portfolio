@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg-lf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1224"/>
+      <stop offset="100%" stop-color="#19163d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-lf)"/>
+  <circle cx="640" cy="110" r="130" fill="#38bdf8" opacity="0.12"/>
+  <circle cx="170" cy="340" r="130" fill="#8b5cf6" opacity="0.14"/>
+  <text x="400" y="105" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="40" font-weight="800">LinkForge</text>
+  <text x="400" y="140" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="18">URL Shortener &amp; Real-Time Click Analytics</text>
+  <!-- Analytics bars -->
+  <rect x="140" y="185" width="240" height="175" rx="12" fill="#111633" stroke="#2d365c" stroke-width="1.5"/>
+  <text x="165" y="218" fill="#16f2b3" font-family="ui-monospace, monospace" font-size="14" font-weight="600">302 Redirect Pipeline</text>
+  <rect x="165" y="290" width="28" height="48" rx="4" fill="#8b5cf6"/>
+  <rect x="208" y="265" width="28" height="73" rx="4" fill="#ec4899"/>
+  <rect x="251" y="242" width="28" height="96" rx="4" fill="#16f2b3"/>
+  <rect x="294" y="255" width="28" height="83" rx="4" fill="#38bdf8"/>
+  <rect x="337" y="275" width="28" height="63" rx="4" fill="#a855f7"/>
+  <!-- Feature card -->
+  <rect x="415" y="185" width="245" height="175" rx="12" fill="#111633" stroke="#2d365c" stroke-width="1.5"/>
+  <text x="440" y="222" fill="#f472b6" font-family="ui-monospace, monospace" font-size="14" font-weight="600">Non-Blocking Telemetry</text>
+  <text x="440" y="256" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="14">• Custom Aliases &amp; Expiry</text>
+  <text x="440" y="284" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="14">• QR Code Generation</text>
+  <text x="440" y="312" fill="#cbd5e1" font-family="ui-monospace, monospace" font-size="14">• Browser / OS / Geo</text>
+  <text x="440" y="340" fill="#16f2b3" font-family="ui-monospace, monospace" font-size="14">• JWT Auth &amp; MongoDB</text>
+</svg>

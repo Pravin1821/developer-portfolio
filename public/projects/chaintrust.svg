@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg-ct" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1224"/>
+      <stop offset="50%" stop-color="#171b3a"/>
+      <stop offset="100%" stop-color="#1e1338"/>
+    </linearGradient>
+    <linearGradient id="accent-ct" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#16f2b3"/>
+      <stop offset="100%" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg-ct)"/>
+  <g opacity="0.12" stroke="#8b5cf6" stroke-width="1">
+    <path d="M0 90h800M0 180h800M0 270h800M0 360h800M160 0v450M320 0v450M480 0v450M640 0v450"/>
+  </g>
+  <circle cx="650" cy="110" r="140" fill="#8b5cf6" opacity="0.14"/>
+  <circle cx="150" cy="360" r="120" fill="#16f2b3" opacity="0.1"/>
+  <!-- State machine nodes -->
+  <g transform="translate(115, 165)">
+    <rect x="0" y="20" width="110" height="44" rx="10" fill="#111633" stroke="#16f2b3" stroke-width="2"/>
+    <text x="55" y="47" text-anchor="middle" fill="#16f2b3" font-family="ui-monospace, monospace" font-size="14" font-weight="600">CREATED</text>
+    <line x1="110" y1="42" x2="152" y2="42" stroke="url(#accent-ct)" stroke-width="2.5"/>
+    <rect x="152" y="20" width="110" height="44" rx="10" fill="#111633" stroke="#8b5cf6" stroke-width="2"/>
+    <text x="207" y="47" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="14" font-weight="600">FUNDED</text>
+    <line x1="262" y1="42" x2="304" y2="42" stroke="url(#accent-ct)" stroke-width="2.5"/>
+    <rect x="304" y="20" width="120" height="44" rx="10" fill="#111633" stroke="#ec4899" stroke-width="2"/>
+    <text x="364" y="47" text-anchor="middle" fill="#f9a8d4" font-family="ui-monospace, monospace" font-size="14" font-weight="600">APPROVED</text>
+    <line x1="424" y1="42" x2="466" y2="42" stroke="url(#accent-ct)" stroke-width="2.5"/>
+    <rect x="466" y="20" width="104" height="44" rx="10" fill="#16f2b3" fill-opacity="0.18" stroke="#16f2b3" stroke-width="2"/>
+    <text x="518" y="47" text-anchor="middle" fill="#16f2b3" font-family="ui-monospace, monospace" font-size="14" font-weight="700">PAID</text>
+  </g>
+  <text x="400" y="108" text-anchor="middle" fill="#ffffff" font-family="system-ui, sans-serif" font-size="38" font-weight="800">ChainTrust</text>
+  <text x="400" y="142" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="18">Decentralized Escrow Marketplace • 8-State FSM &amp; RBAC</text>
+  <rect x="235" y="285" width="330" height="40" rx="20" fill="#111633" stroke="#2d365c"/>
+  <text x="400" y="310" text-anchor="middle" fill="#16f2b3" font-family="ui-monospace, monospace" font-size="14">15+ REST Endpoints • JWT • MongoDB</text>
+</svg>
